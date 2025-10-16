@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Loop Example</title>
+</head>
+<body>
+  <h2>For Loop Output:</h2>
+  <p id="forLoop"></p>
+  <h2>While Loop Output:</h2>
+  <p id="whileLoop"></p>
+  <h2>Do-while Loop Output:</h2>
+  <p id="doWhileLoop"></p>
+
+
+  <script>
+    let text = "";
+    for (let i = 1; i <= 5; i++) {
+      text += "Number is " + i + "<br>";
+    }
+
+    let i = 1;
+    let value = "";
+    while (i <= 5){
+        value += "Count: " + i + "<br>";
+        i++;
+    }
+
+    let d = 1;
+    let t = "";
+    do {
+      t += "Value: " + d + "<br>";
+      d++;
+    } while (d <= 5);
+    document.getElementById("doWhileLoop").innerHTML = text;
+
+    document.getElementById("forLoop").innerHTML = text;
+    document.getElementById("whileLoop").innerHTML = value;
+
+  </script>
+</body>
+</html>
